@@ -9899,6 +9899,81 @@
       "checked_at": "2026-11-28T16:38:50+08:00",
       "prices": {},
       "by_airline": {}
+    },
+    {
+      "date": "2026-11-29",
+      "checked_at": "2026-11-29T16:15:57+08:00",
+      "prices": {
+        "ECONOMY": {
+          "cabin": "ECONOMY",
+          "price": 22967.0,
+          "currency": "TWD",
+          "departure_date": "2027-02-02",
+          "return_date": "2027-02-08",
+          "carriers": [
+            "國泰航空"
+          ],
+          "stops_outbound": 1,
+          "stops_return": null,
+          "checked_at": "2026-11-29T16:15:57+08:00"
+        }
+      },
+      "by_airline": {
+        "ECONOMY": {
+          "國泰航空": {
+            "cabin": "ECONOMY",
+            "price": 22967.0,
+            "currency": "TWD",
+            "departure_date": "2027-02-02",
+            "return_date": "2027-02-08",
+            "carriers": [
+              "國泰航空"
+            ],
+            "stops_outbound": 1,
+            "stops_return": null,
+            "checked_at": "2026-11-29T16:15:57+08:00"
+          },
+          "星宇航空": {
+            "cabin": "ECONOMY",
+            "price": 30401.0,
+            "currency": "TWD",
+            "departure_date": "2027-02-02",
+            "return_date": "2027-02-08",
+            "carriers": [
+              "星宇航空"
+            ],
+            "stops_outbound": 0,
+            "stops_return": null,
+            "checked_at": "2026-11-29T16:15:57+08:00"
+          },
+          "中華航空": {
+            "cabin": "ECONOMY",
+            "price": 30572.0,
+            "currency": "TWD",
+            "departure_date": "2027-02-02",
+            "return_date": "2027-02-08",
+            "carriers": [
+              "中華航空"
+            ],
+            "stops_outbound": 0,
+            "stops_return": null,
+            "checked_at": "2026-11-29T16:15:57+08:00"
+          },
+          "長榮航空": {
+            "cabin": "ECONOMY",
+            "price": 31638.0,
+            "currency": "TWD",
+            "departure_date": "2027-02-02",
+            "return_date": "2027-02-08",
+            "carriers": [
+              "長榮航空"
+            ],
+            "stops_outbound": 0,
+            "stops_return": null,
+            "checked_at": "2026-11-29T16:15:57+08:00"
+          }
+        }
+      }
     }
   ],
   "previous_criteria": null
