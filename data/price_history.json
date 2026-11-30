@@ -9974,6 +9974,12 @@
           }
         }
       }
+    },
+    {
+      "date": "2026-11-30",
+      "checked_at": "2026-11-30T17:22:45+08:00",
+      "prices": {},
+      "by_airline": {}
     }
   ],
   "previous_criteria": null
