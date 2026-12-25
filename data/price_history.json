@@ -12069,6 +12069,12 @@
       "checked_at": "2026-12-24T14:59:34+08:00",
       "prices": {},
       "by_airline": {}
+    },
+    {
+      "date": "2026-12-25",
+      "checked_at": "2026-12-25T15:19:47+08:00",
+      "prices": {},
+      "by_airline": {}
     }
   ],
   "previous_criteria": null
